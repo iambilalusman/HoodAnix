@@ -89,7 +89,7 @@ A **modern and responsive e-commerce application** built with **Next.js, React, 
 ## 👨‍💻 Developer
 
 **Muhammad Bilal**  
-📧 [bilalusman1291@gmail.com](mailto:imbilalusman@gmail.com)  
+📧 [imbilalusman@gmail.com](mailto:imbilalusman@gmail.com)  
 🌐 [Portfolio](https://iambilalusman.vercel.app/)  
 🐙 [GitHub](https://github.com/iambilalusman)
 
