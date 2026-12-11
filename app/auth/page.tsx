@@ -6,7 +6,7 @@ import { signIn } from "next-auth/react";
 import themeColors from "@/app/component/themeColors/themeColor";
 import { toast } from "react-hot-toast";
 import { FiUser, FiMail, FiLock } from "react-icons/fi";
-
+ 
 const AuthPage = () => {
     const theme = themeColors.dark;
     const router = useRouter();
