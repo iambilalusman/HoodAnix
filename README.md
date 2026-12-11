@@ -61,7 +61,7 @@ A **modern and responsive e-commerce application** built with **Next.js, React, 
 1. **Clone the Repository:**
    
    ```bash
-   https://github.com/Bilal742/HoodAnix.git
+   https://github.com/iambilalusman/HoodAnix.git
 3. **Install Dependencies:**
    
    ```bash
@@ -89,7 +89,7 @@ A **modern and responsive e-commerce application** built with **Next.js, React, 
 ## 👨‍💻 Developer
 
 **Muhammad Bilal**  
-📧 [bilalusman1291@gmail.com](mailto:bilalusman1291@gmail.com)  
-🌐 [Portfolio](https://imuhammad-bilal.vercel.app/)  
-🐙 [GitHub](https://github.com/Bilal742)
+📧 [bilalusman1291@gmail.com](mailto:imbilalusman@gmail.com)  
+🌐 [Portfolio](https://iambilalusman.vercel.app/)  
+🐙 [GitHub](https://github.com/iambilalusman)
 
